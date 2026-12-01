@@ -16,7 +16,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     number: '01', name: 'ChurnGuard AI', category: 'CUSTOMER ANALYTICS · AGENTIC AI', theme: 'churn',
-    description: 'A customer analytics application that connects churn prediction with retrieval-assisted retention planning.',
+    description: 'A churn score tells a support team who might leave. I connected a churn classifier to a LangGraph agent that looks up retention guidance, answers follow-up questions, and exports a plan as a PDF.',
     features: 'Compare customer risk, generate a retention strategy, ask follow-up questions, and export the plan as a PDF.',
     tags: ['Python', 'Scikit-Learn', 'LangGraph', 'LangChain', 'ChromaDB', 'Groq'],
     github: 'https://github.com/TechySuryansh/GenAI',
@@ -26,8 +26,8 @@ export const projects: Project[] = [
     caseStudy: '/projects/churnguard/',
   },
   {
-    number: '02', name: 'Mental Health Tracker', category: 'MACHINE LEARNING · WELLNESS', theme: 'mental',
-    description: 'A wellness assessment project exploring the relationship between student habits, social-media use, and a predicted mental-health score.',
+    number: '02', name: 'Mental Health Tracker', category: 'Student wellness', theme: 'mental',
+    description: 'A React questionnaire sends sleep, study, social-media use, and self-reported stress to a Python API. Each submission returns a model estimate of the student’s mental-health score. The prediction API handles one assessment at a time and keeps no score history.',
     features: 'A web assessment interface paired with a Python prediction API. Inputs include sleep, activity, study time, social-media usage, and self-reported stress.',
     tags: ['Python', 'React', 'TypeScript', 'Pandas'],
     github: 'https://github.com/TechySuryansh/Mental_Health_Tracker',
@@ -36,8 +36,8 @@ export const projects: Project[] = [
     tryIt: 'Explore the assessment with sample inputs. This is an educational prototype, not a clinical assessment.',
   },
   {
-    number: '03', name: 'Chat Bot', category: 'CONVERSATIONAL AI · TOOL USE', theme: 'chat',
-    description: 'A conversational AI project with thread-based memory and tools for searching the web and uploaded documents.',
+    number: '03', name: 'Conversational AI Chatbot', category: 'Conversational search', theme: 'chat',
+    description: 'I built a chat interface for asking follow-up questions about a PDF. The Python backend searches passages with FAISS, returns the source filename, and saves conversation threads with LangGraph and SQLite.',
     features: 'The current repository implements a LangGraph agent, persistent conversation checkpoints, configurable personas, and document-source citation instructions.',
     tags: ['Python', 'LangChain', 'LangGraph', 'LLMs'],
     github: 'https://github.com/TechySuryansh/Chat_Bot',

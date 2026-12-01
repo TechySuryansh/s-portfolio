@@ -1,1 +1,9 @@
-export default function NotFound(){return <main className="container section"><p className="eyebrow">404 / PAGE NOT FOUND</p><h1>Let’s get you back on track.</h1><p className="contact-copy">This page doesn’t exist.</p><a className="button primary" href="/">Back to portfolio ↗</a></main>}
+import Link from 'next/link';
+
+export default function NotFound() {
+  return <main id="main" className="container section" tabIndex={-1}>
+    <p className="eyebrow">404 / Page not found</p>
+    <h1>Let’s get you back on track.</h1>
+    <Link className="button primary" href="/">Back to portfolio</Link>
+  </main>;
+}
